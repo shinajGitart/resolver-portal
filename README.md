@@ -1,4 +1,4 @@
-# Resolver – Internal Feedback Portal
+# Resolver – Internal Suggestion & Data Management Portal
 
 Resolver is an internal tool designed to help employees submit
 feedback, suggestions, and concerns to management in a structured way.
